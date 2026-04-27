@@ -1,0 +1,25 @@
+platform:
+  name: twitter
+  display_name: "Twitter/X"
+
+  auth:
+    consumer_key_env: TWITTER_CONSUMER_KEY
+    consumer_secret_env: TWITTER_CONSUMER_SECRET
+    access_token_env: TWITTER_ACCESS_TOKEN
+    access_token_secret_env: TWITTER_ACCESS_TOKEN_SECRET
+
+  constraints:
+    max_tweet_length: 280
+    max_thread_tweets: 10
+    hashtag_limit: 3
+    link_placeholder_length: 23
+
+  rate_limits:
+    tweets_per_hour: 1
+    tweets_per_day: 3
+
+  publishing:
+    default_visibility: public
+    auto_delete_on_error: false
+
+  enabled: true

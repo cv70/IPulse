@@ -1,0 +1,20 @@
+schedules:
+  content_pipeline:
+    description: "Main content creation and publishing"
+    cron: "0 8,14,20 * * *"
+    personas:
+      - tech_ai
+    platforms:
+      - twitter
+
+  topic_discovery:
+    description: "Fetch and store trending topics"
+    cron: "17 */2 * * *"
+    sources:
+      - hackernews
+      - zhihu
+
+  analytics:
+    description: "Collect metrics and generate reports"
+    cron: "0 3 * * 1"
+    report_output: output/reports/

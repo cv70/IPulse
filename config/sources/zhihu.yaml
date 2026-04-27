@@ -1,0 +1,21 @@
+source:
+  name: zhihu
+  display_name: "知乎"
+
+  api:
+    hot_list_url: "https://www.zhihu.com/api/v3/feed/topstory/hot-lists/total"
+    timeout_seconds: 10
+
+  fetch:
+    limit: 50
+    headers:
+      User-Agent: "Mozilla/5.0 (compatible; IPulse/0.1)"
+
+  filters:
+    min_heat: 1000
+    exclude_categories:
+      - 娱乐
+      - 体育
+
+  rate_limit:
+    requests_per_minute: 5

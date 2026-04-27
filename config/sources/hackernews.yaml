@@ -1,0 +1,23 @@
+source:
+  name: hackernews
+  display_name: "Hacker News"
+
+  api:
+    base_url: "https://hacker-news.firebaseio.com/v0"
+    timeout_seconds: 10
+
+  fetch:
+    story_types:
+      - top
+      - best
+    max_stories: 30
+    min_score: 50
+
+  filters:
+    exclude_domains:
+      - youtube.com
+      - vimeo.com
+    min_comment_count: 10
+
+  rate_limit:
+    requests_per_minute: 30

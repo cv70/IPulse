@@ -1,0 +1,38 @@
+tasks:
+  topic_ranking:
+    model: gpt-4o-mini
+    provider: openai
+    temperature: 0.1
+    max_tokens: 2048
+    fallback:
+      model: claude-sonnet-4-20250514
+      provider: anthropic
+      temperature: 0.1
+
+  content_generation:
+    model: claude-sonnet-4-20250514
+    provider: anthropic
+    temperature: 0.7
+    max_tokens: 1024
+    fallback:
+      model: gpt-4o
+      provider: openai
+      temperature: 0.7
+
+  quality_check:
+    model: gpt-4o-mini
+    provider: openai
+    temperature: 0.0
+    max_tokens: 512
+
+  translation:
+    model: gpt-4o
+    provider: openai
+    temperature: 0.3
+    max_tokens: 1024
+
+  analytics_insights:
+    model: claude-sonnet-4-20250514
+    provider: anthropic
+    temperature: 0.5
+    max_tokens: 2048

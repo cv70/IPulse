@@ -1,0 +1,20 @@
+app:
+  name: IPulse
+  version: "0.1.0"
+  environment: production
+  log_level: INFO
+  log_format: json
+  data_dir: data
+  output_dir: output
+
+pipeline:
+  max_topics_per_run: 5
+  content_per_run: 1
+  quality_threshold: 0.7
+  retry_attempts: 2
+  retry_delay_seconds: 30
+
+state:
+  db_path: data/ipulse.db
+  dedup_window_hours: 48
+  archive_after_days: 30
